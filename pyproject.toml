@@ -1,0 +1,13 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "sentence-transformers>=5.2.2",
+    "streamlit>=1.54.0",
+    "torch>=2.10.0",
+    "transformers>=5.1.0",
+]
